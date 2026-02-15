@@ -1,0 +1,2 @@
+entry_time,direction,entry_price,size,market_slug,condition_id,exit_time,exit_price,pnl
+2026-02-15T10:35:27.359373,UP,0.45,7.777777777777778,btc-updown-test,0xtest,2026-02-15T10:35:27.359416,0.82,2.8777777777777773
